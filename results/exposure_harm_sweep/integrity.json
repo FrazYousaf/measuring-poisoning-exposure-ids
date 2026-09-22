@@ -1,0 +1,30 @@
+{
+  "raw_total_rows": 27520260,
+  "retained_future_rows": 14285291,
+  "complete_windows": 142,
+  "total_windows": 143,
+  "update_opportunities_per_branch": 28,
+  "window_size": 100000,
+  "update_every_windows": 5,
+  "future_labels_used_by_defender": false,
+  "future_labels_used_for_offline_evaluation": true,
+  "future_labels_used_for_fp_diagnosis": true,
+  "fp_diagnosis_used_for_model_selection_in_this_run": false,
+  "poisoning_enabled": true,
+  "poisoning_rhoB_values": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "clean_and_poison_branches_matched": true,
+  "promotion_gate_enabled": true,
+  "promotion_gate_type": "frozen practical global + protected-family margins",
+  "promotion_thresholds_changed_from_previous_run": false,
+  "family_balanced_attack_replay": true,
+  "fixed_replay_same_for_all_seeds_and_branches": true,
+  "all_attack_families_retained": true,
+  "reports_full_all_attack_metrics": true,
+  "reports_non_scanning_sensitivity": true,
+  "cross_split_exact_feature_groups_controlled": true
+}

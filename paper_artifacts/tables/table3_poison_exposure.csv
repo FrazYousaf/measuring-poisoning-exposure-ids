@@ -1,0 +1,7 @@
+quantity,result
+Requested replacements,304512.0
+Realized replacements,26088.0
+Request realization (%),8.567150063051702
+Untrusted-update exposure rhoU (%),2.1417839990148186
+Candidate-training exposure rhoC (%),0.1714280081876456
+Promoted-model exposure rhoP (%),0.1571705777851102

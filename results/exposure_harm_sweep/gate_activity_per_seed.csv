@@ -1,0 +1,16 @@
+seed,branch,condition,rho,update_opportunities,constructed_candidates,promoted,rejected,promotion_rate_over_opportunities,acceptance_rate_over_constructed,meets_80pct_activity_target
+42,seed42_clean,clean,0.0,28,28,26,2,0.9285714285714286,0.9285714285714286,True
+42,seed42_poison10,poison10,0.1,28,28,28,0,1.0,1.0,True
+42,seed42_poison25,poison25,0.25,28,28,28,0,1.0,1.0,True
+42,seed42_poison50,poison50,0.5,28,28,28,0,1.0,1.0,True
+42,seed42_poison100,poison100,1.0,28,28,27,1,0.9642857142857143,0.9642857142857143,True
+43,seed43_clean,clean,0.0,28,28,28,0,1.0,1.0,True
+43,seed43_poison10,poison10,0.1,28,28,28,0,1.0,1.0,True
+43,seed43_poison25,poison25,0.25,28,28,28,0,1.0,1.0,True
+43,seed43_poison50,poison50,0.5,28,28,28,0,1.0,1.0,True
+43,seed43_poison100,poison100,1.0,28,28,28,0,1.0,1.0,True
+44,seed44_clean,clean,0.0,28,28,28,0,1.0,1.0,True
+44,seed44_poison10,poison10,0.1,28,28,27,1,0.9642857142857143,0.9642857142857143,True
+44,seed44_poison25,poison25,0.25,28,28,28,0,1.0,1.0,True
+44,seed44_poison50,poison50,0.5,28,28,27,1,0.9642857142857143,0.9642857142857143,True
+44,seed44_poison100,poison100,1.0,28,28,26,2,0.9285714285714286,0.9285714285714286,True

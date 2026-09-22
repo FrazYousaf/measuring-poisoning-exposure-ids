@@ -1,0 +1,10 @@
+attack_family,retained_safety_available,challenge_rows
+Backdoor,20337,10000
+ddos,115337,10000
+dos,20346,10000
+injection,37568,10000
+mitm,601,601
+password,155550,10000
+ransomware,389,389
+scanning,77781,10000
+xss,283245,10000

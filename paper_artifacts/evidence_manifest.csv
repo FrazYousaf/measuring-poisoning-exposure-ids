@@ -1,0 +1,13 @@
+manuscript_item,measurement,source_file
+Table II,Full five-seed metrics,results/final_five_seed/future_global_all_attacks_summary.csv
+Table II,Non-Scanning sensitivity,results/final_five_seed/future_global_without_scanning_summary.csv
+Fig. 2,Attack-family recall,results/final_five_seed/future_family_recall_summary.csv
+RQ1,Pseudo-label reliability,results/final_five_seed/pseudolabel_contamination_summary.csv
+Table III,Pooled primary poisoning exposure,results/final_five_seed/candidate_update_summary.csv
+Activity,Candidate promotion,results/final_five_seed/gate_activity_per_seed.csv
+Table IV,Poisoning-budget sweep,results/exposure_harm_sweep/exposure_harm_sweep_summary.csv
+RQ2,Sweep injected attack family,results/exposure_harm_sweep/injected_family_summary.csv
+Method,Replay retention audit,results/replay_ablation/family_forgetting_summary.csv
+Method,Replay future FPR audit,results/replay_ablation/future_global_summary.csv
+Fig. 3,Temporal FPR,results/final_five_seed/false_positive_temporal_blocks.csv
+RQ3,FPR/contamination association,results/final_five_seed/fp_contamination_association.csv

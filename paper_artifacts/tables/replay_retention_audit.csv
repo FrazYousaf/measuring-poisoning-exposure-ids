@@ -1,0 +1,3 @@
+replay,future_fpr_pct,mitm_candidate_recall_mean_pct,mitm_candidate_recall_min_pct,ransomware_candidate_recall_mean_pct,ransomware_candidate_recall_min_pct
+Random attack,10.21772768808191,74.20965058236273,22.961730449251238,83.52307503978454,82.51928020565553
+Family-balanced,11.39523105218396,99.15616829094368,93.51081530782028,99.7184477904272,99.22879177377892

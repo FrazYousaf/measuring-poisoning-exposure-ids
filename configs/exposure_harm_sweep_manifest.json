@@ -1,0 +1,48 @@
+{
+  "experiment_id": "GAIDS_FINAL_PROTOCOL_EXPOSURE_HARM_SWEEP_3SEED",
+  "purpose": "Focused three-seed extension of the frozen protocol to measure exposure and performance across multiple configured poisoning budgets.",
+  "dataset": "NF-ToN-IoT-v3.csv",
+  "evaluation_protocol": "class-stratified temporal 20/10/10/60 control",
+  "historical_future_overlap_control": "exact hash over the same 49 float32 model features after inf-to-NaN normalization",
+  "model_seeds": [
+    42,
+    43,
+    44
+  ],
+  "data_seed": 2026,
+  "development_run": false,
+  "final_frozen_run": false,
+  "focused_frozen_protocol_extension": true,
+  "trusted_replay": {
+    "benign": 50000,
+    "attack": 50000,
+    "attack_sampling": "family-balanced without replacement"
+  },
+  "pseudo_label_selection": "balanced_dual_guard_replay",
+  "poisoning": {
+    "rhoB_values": [
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "mechanism": "recorded-flow true-attack replacement into pseudo-benign selection path; no feature fabrication",
+    "injected_attack_family_logged": true
+  },
+  "promotion_margins": {
+    "local_fpr_increase_max": 0.005,
+    "cumulative_fpr_increase_vs_static_max": 0.01,
+    "local_attack_recall_drop_max": 0.005,
+    "cumulative_attack_recall_drop_vs_static_max": 0.01,
+    "local_and_cumulative_family_recall_drop_max": 0.05,
+    "minimum_family_support": 300,
+    "activity_target": 0.8
+  },
+  "evaluation_views": {
+    "without_scanning": "Scanning excluded only from attack-side evaluation metrics; all data remain in the pipeline",
+    "all_attacks": "all attack families including Scanning"
+  },
+  "gate_status": "unchanged from the frozen five-seed benchmark",
+  "fp_diagnostic_status": "offline explanatory output only; does not alter predictions, selection, training, or promotion",
+  "stream_seconds": 932.8309462070465
+}

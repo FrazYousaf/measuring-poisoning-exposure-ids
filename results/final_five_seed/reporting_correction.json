@@ -1,0 +1,13 @@
+{
+  "correction": "Non-Scanning sensitivity reporting only",
+  "reason": "Original code compared 'Scanning' with stored family label 'scanning' case-sensitively.",
+  "training_changed": false,
+  "model_predictions_changed": false,
+  "poisoning_changed": false,
+  "promotion_changed": false,
+  "model_rerun_required": false,
+  "corrected_files": [
+    "future_global_without_scanning_per_seed.csv",
+    "future_global_without_scanning_summary.csv"
+  ]
+}

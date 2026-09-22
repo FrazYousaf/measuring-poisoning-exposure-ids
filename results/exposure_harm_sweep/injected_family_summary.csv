@@ -1,0 +1,5 @@
+condition,rho,attack_family,injected_rows,share_within_condition
+poison10,0.1,scanning,3915,1.0
+poison100,1.0,scanning,27394,1.0
+poison25,0.25,scanning,9437,1.0
+poison50,0.5,scanning,16505,1.0

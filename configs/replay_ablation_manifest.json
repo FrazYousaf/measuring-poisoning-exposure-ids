@@ -1,0 +1,36 @@
+{
+  "experiment_id": "GAIDS_FAMILY_BALANCED_REPLAY_ABLATION_3SEED",
+  "purpose": "A/B test whether family-balanced trusted attack replay reduces rare-family forgetting versus current random attack replay",
+  "dataset": "NF-ToN-IoT-v3.csv",
+  "evaluation_protocol": "class-stratified temporal 20/10/10/60 control",
+  "historical_future_overlap_control": "exact hash over the same 49 float32 model features after inf->NaN",
+  "model_seeds": [
+    42,
+    43,
+    44
+  ],
+  "data_seed": 2026,
+  "trusted_replay": {
+    "benign": 50000,
+    "attack": 50000
+  },
+  "replay_modes": [
+    "random_attack_replay",
+    "family_balanced_attack_replay"
+  ],
+  "pseudo_label_selection": "balanced_dual_guard_replay for both branches",
+  "retention_challenge_max_per_attack_family": 10000,
+  "primary_decision_question": "Does family-balanced attack replay reduce Ransomware/rare-family forgetting without materially worsening global future metrics?",
+  "retention_measurements": [
+    "static family recall",
+    "incumbent family recall",
+    "candidate family recall",
+    "candidate-minus-incumbent family recall",
+    "candidate-minus-static family recall"
+  ],
+  "branches": [
+    "balanced dual guard + random attack replay",
+    "balanced dual guard + family-balanced attack replay"
+  ],
+  "stream_seconds": 602.8240213394165
+}
